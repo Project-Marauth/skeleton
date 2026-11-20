@@ -1,0 +1,8 @@
+"marauth-skeleton"
+{
+    "base" "marauth"
+    "title" "Marauth Skeleton"
+    "author" "Your Name Here"
+    "category" "rp"
+    "menusystem" "1"
+}

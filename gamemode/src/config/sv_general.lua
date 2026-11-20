@@ -1,0 +1,1 @@
+-- Server-only schema config. Webhooks, API keys and other secrets belong here and never in a shared or client file, since those are sent to every player.

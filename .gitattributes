@@ -1,0 +1,8 @@
+# Normalise line endings of text files
+* text=auto eol=lf
+*.png binary
+*.vtf binary
+*.mdl binary
+*.wav binary
+*.mp3 binary
+*.ogg binary

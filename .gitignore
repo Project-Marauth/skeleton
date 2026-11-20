@@ -1,0 +1,6 @@
+# Local agent and editor settings.
+/.claude/settings.local.json
+/.agents/
+
+# Local audio projects.
+*.aup3

@@ -1,0 +1,1 @@
+-- Client-side schema hooks: drawing, HUD changes and menu overrides. Define them as `function SCHEMA:HookName(...)`, the same way as the shared and server files.
