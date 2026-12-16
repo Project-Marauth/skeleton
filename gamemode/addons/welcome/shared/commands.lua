@@ -1,7 +1,7 @@
 marauth.command:Add("welcome", {
-    displayName = "Welcome",
-    description = "Shows the server's welcome message again.",
-    category = "General",
+    displayName = "@welcome.command.name",
+    description = "@welcome.command.description",
+    category = "@command.category.general",
     OnRun = function(def, caller)
         return marauth.skeleton.welcome:GetMessage(caller)
     end,

@@ -1,5 +1,5 @@
 FACTION.name = "Citizen"
-FACTION.description = "The default faction. Everyone starts here. Citizens have no special access; they're the blank canvas your roleplay is built on."
+FACTION.description = "@skeleton.faction.citizen.description"
 FACTION.color = MARAUTH_COLOR_FACTION_CITIZEN
 FACTION.abbreviation = "CIT"
 FACTION.icon = Material("icon16/user.png")

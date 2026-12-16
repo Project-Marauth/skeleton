@@ -1,6 +1,6 @@
 -- An example drink. The item ID comes from the filename (`sh_example_water.lua` becomes `example_water`), and code refers to it by that ID, as in `client:GiveItem("example_water")`.
-ITEM.name = "Bottle of Water"
-ITEM.description = "A plain bottle of water. A minimal, working item you can copy to build your own."
+ITEM.name = "@skeleton.item.example_water.name"
+ITEM.description = "@skeleton.item.example_water.description"
 
 ITEM.base = "base_food"
 ITEM.category = MARAUTH_ITEM_PROVISION

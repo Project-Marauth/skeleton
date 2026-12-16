@@ -1,5 +1,5 @@
 FACTION.name = "Staff"
-FACTION.description = "An example of a second, restricted faction. Gate who may join it with whitelists; the faction file only defines the team."
+FACTION.description = "@skeleton.faction.staff.description"
 FACTION.color = MARAUTH_COLOR_FACTION_STAFF
 FACTION.abbreviation = "STAFF"
 FACTION.icon = Material("icon16/shield.png")

@@ -1,5 +1,5 @@
 CLASS.name = "Unemployed"
-CLASS.description = "The default class inside the Citizen faction. Copy this file to add jobs; each class belongs to exactly one faction."
+CLASS.description = "@skeleton.class.citizen_unemployed.description"
 CLASS.faction = FACTION_CITIZEN
 CLASS.sortOrder = 1
 
