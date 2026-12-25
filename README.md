@@ -5,9 +5,9 @@ The official starting point for building a schema on the [marauth](https://proje
 ## Requirements
 
 - Garry's Mod with a dedicated or listen server.
-- The marauth framework, installed as `garrysmod/gamemodes/marauth`. The framework is in early access and its repository is private. Apply at <https://project-marauth.com/apply>; the early access terms explain what access allows.
+- The marauth framework, installed as `garrysmod/gamemodes/marauth`. Get it from <https://github.com/Project-Marauth/framework>. The folder has to be called `marauth`.
 
-This skeleton is public and MIT licensed, so you may copy, rename and publish schemas made from it. That does not cover the framework itself: never bundle, mirror or upload framework code with your schema.
+Both the framework and this skeleton are MIT licensed, so you may copy, rename and publish schemas made from them, as long as you keep the licence notices. Some files bundled with the framework belong to others; its readme lists them.
 
 ## Quick start
 
@@ -18,7 +18,8 @@ This skeleton is public and MIT licensed, so you may copy, rename and publish sc
    - `gamemode/src/boot.lua`: the `SCHEMA` name, description, author and version, and the `marauth.skeleton` namespace.
    - `content/materials/marauth-skeleton/`: the folder your own icons and materials go in.
 3. Start the server with `+gamemode marauth-<yourname>`.
-4. Look for `Skeleton schema loaded` in the console. It comes from `SCHEMA:OnSchemaLoaded` in `gamemode/src/hooks/sh_hooks.lua`.
+4. To give players the framework's fonts, icons and sounds, add `resource.AddWorkshop("3735785184")` to `gamemode/src/config/sv_general.lua`.
+5. Look for `Skeleton schema loaded` in the console. It comes from `SCHEMA:OnSchemaLoaded` in `gamemode/src/hooks/sh_hooks.lua`.
 
 ## What is in it
 
@@ -62,7 +63,7 @@ New gameplay goes in `gamemode/addons/<name>/` as a folder addon, not in `src/`.
 ## Rules of the road
 
 - Register data through the framework's APIs, such as `marauth.faction`, `marauth.command` and `marauth.introText`.
-- Network through `marauth.net`, load files through `marauth.util:Include`, and save data through `marauth.database` or `marauth.util:WriteJSON`.
+- Network with `net` on registered `marauth.*` strings, load files through `marauth.util:Include`, and save data through `marauth.database` or `marauth.util:WriteJSON`.
 - Treat everything a client sends as hostile, and check it again on the server.
 - Follow the GLua style in [STYLE.md](STYLE.md).
 
@@ -72,4 +73,4 @@ The framework's manuals and API reference are at <https://wiki.project-marauth.c
 
 ## License
 
-[MIT](LICENSE). The license covers this skeleton only, not the marauth framework.
+[MIT](LICENSE). The framework has its own copy of the same license.
